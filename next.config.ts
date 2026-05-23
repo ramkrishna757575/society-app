@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  allowedDevOrigins: ["linux", "*.local", "192.168.1.9"],
 };
 
 export default nextConfig;
